@@ -1,7 +1,7 @@
 class CuentaBancaria:
 
     def __init__(self, titular: str, tipo_cuenta: str, saldo: float = 0.0):
-        # Atributos de la clase (3 atributos)
+
         self.titular = titular
         self.tipo_cuenta = tipo_cuenta
         self.saldo = saldo
