@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7ce936b5-2113-4080-ab64-c0752126ec46" name="Changes" comment="SEMANA 03:Comparación entre Programación Tradicional y Programación Orientada a Objetos en Python.">
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/garci/PycharmProjects/2627-POO-Garcia-Josselin" value="3Mz0QQ9wQRZrtka4hLFS09mysQr" />
+    </persistenceIdMap>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Gabii050&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Gabii050/2627-POO-Garcia-Josselin.git&quot;,
+    &quot;accountId&quot;: &quot;9a263edd-98a4-4046-a27b-2c93648af479&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000001309741" />
+      <entry key="MS500" value="1.0105544850354347" />
+      <entry key="S2" value="1.3205429497989913" />
+      <entry key="S5" value="1.65244214567577" />
+      <entry key="S10" value="2.0308260642784113" />
+      <entry key="S30" value="3.595163219662696" />
+      <entry key="S60" value="5.091530418922493" />
+      <entry key="M2" value="6.664115182613213" />
+      <entry key="M5" value="10.271328810957671" />
+      <entry key="M10" value="15.828809787977761" />
+      <entry key="M15" value="19.69330542989128" />
+      <entry key="M30" value="25.640063639804225" />
+      <entry key="H1" value="29.779754241384758" />
+      <entry key="H2" value="32.23704057431759" />
+      <entry key="H4" value="33.57781770119246" />
+      <entry key="D1" value="34.757090721354835" />
+      <entry key="W1" value="34.965151657228084" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.147318682586761E-216" />
+      <entry key="S5" value="8.25566674670483E-87" />
+      <entry key="S10" value="1.8901433695408703E-43" />
+      <entry key="S30" value="1.6481453203984467E-14" />
+      <entry key="S60" value="2.8639857154595474E-7" />
+      <entry key="M2" value="0.0011959575670994701" />
+      <entry key="M5" value="0.1779946801822983" />
+      <entry key="M10" value="0.9433618001893067" />
+      <entry key="M15" value="1.644775337636451" />
+      <entry key="M30" value="2.8677227250852924" />
+      <entry key="H1" value="3.7866337099891307" />
+      <entry key="H2" value="4.351225385199921" />
+      <entry key="H4" value="4.664346164861274" />
+      <entry key="D1" value="4.942425482973379" />
+      <entry key="W1" value="4.991734186871931" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8235910173717678" />
+      <entry key="MS500" value="0.9720099741214292" />
+      <entry key="S2" value="1.3072406976824087" />
+      <entry key="S5" value="1.6455638397245294" />
+      <entry key="S10" value="2.0261856870018855" />
+      <entry key="S30" value="3.5884743408249196" />
+      <entry key="S60" value="5.080341235351619" />
+      <entry key="M2" value="6.653245578622152" />
+      <entry key="M5" value="10.437785685815244" />
+      <entry key="M10" value="16.759550085526346" />
+      <entry key="M15" value="21.325876719710973" />
+      <entry key="M30" value="28.498447019783455" />
+      <entry key="H1" value="33.56050616885342" />
+      <entry key="H2" value="36.58495211136803" />
+      <entry key="H4" value="38.240403360080286" />
+      <entry key="D1" value="39.69920743646347" />
+      <entry key="W1" value="39.956841345291075" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MyzMbVGyy97ud19g0pJbc5U9pf" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="fusionEnabled" value="true" />
+        <option name="fusionTierId" value="balance" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="fusion" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.cuenta_bancaria.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.mascota.executor&quot;: &quot;Run&quot;,
+    &quot;Python.tradicional.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Git&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-821f704e66d9-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.9437.214" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7ce936b5-2113-4080-ab64-c0752126ec46" name="Changes" comment="" />
+      <created>1796337549436</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796337549436</updated>
+      <workItem from="1796337551183" duration="73000" />
+    </task>
+    <task id="LOCAL-00001" summary="SEMANA 02: Mi primer modelo orientado a objetos en Python">
+      <option name="closed" value="true" />
+      <created>1796339932498</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796339932498</updated>
+    </task>
+    <task id="LOCAL-00002" summary="SEMANA 02: Mi primer modelo orientado a objetos en Python">
+      <option name="closed" value="true" />
+      <created>1796340248544</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796340248544</updated>
+    </task>
+    <task id="LOCAL-00003" summary="SEMANA 03:Comparación entre Programación Tradicional y Programación Orientada a Objetos en Python.">
+      <option name="closed" value="true" />
+      <created>1796937182912</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796937182913</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="SEMANA 02: Mi primer modelo orientado a objetos en Python" />
+    <MESSAGE value="SEMANA 03:Comparación entre Programación Tradicional y Programación Orientada a Objetos en Python." />
+    <option name="LAST_COMMIT_MESSAGE" value="SEMANA 03:Comparación entre Programación Tradicional y Programación Orientada a Objetos en Python." />
+  </component>
+</project>
